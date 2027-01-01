@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ServiceNow CSA（Certified System Administrator）無料お試し模擬試験 10問｜全選択肢解説つき</title>
+  <meta name="description" content="ServiceNow CSA（Certified System Administrator・認定システム管理者）試験向けの無料お試し模擬試験10問。公式ブループリント（KB0011554）の6分野から抜粋。全選択肢の解説、PDI確認先（メニューパス）、公式ドキュメント検索語つき。非公式オリジナル。" />
+  <meta property="og:title" content="ServiceNow CSA（Certified System Administrator）無料お試し模擬試験 10問" />
+  <meta property="og:description" content="パーソナライズと構成、サービスカタログ、Workflow Studio、ACL、Update Set。全選択肢解説・PDI確認先・公式ドキュメント検索語つきの非公式オリジナル模擬試験を体験できます。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aki-minoru.github.io/servicenow-practice-tests/csa.html" />
+  <link rel="canonical" href="https://aki-minoru.github.io/servicenow-practice-tests/csa.html" />
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --navy: #0f2942;
+      --navy-light: #1a3f63;
+      --teal: #0d9488;
+      --teal-dark: #0f766e;
+      --teal-soft: #e6f7f5;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --border-light: #e2e8f0;
+      --ok: #15803d;
+      --ok-bg: #f0fdf4;
+      --ok-border: #86efac;
+      --ng: #b91c1c;
+      --ng-bg: #fef2f2;
+      --ng-border: #fca5a5;
+      --warn-bg: #fffbeb;
+      --warn-border: #fcd34d;
+      --warn-text: #92400e;
+      --shadow: 0 8px 24px rgba(15, 41, 66, 0.08);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: #ffffff;
+      padding: 18px 20px;
+      border-bottom: 4px solid var(--teal);
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    .brand {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand span {
+      color: #5eead4;
+      font-weight: 600;
+    }
+
+    .header-tag {
+      font-size: 0.78rem;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 3px 10px;
+      border-radius: 999px;
+      color: #e2e8f0;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 28px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 28px 32px;
+      border: 1px solid var(--border-light);
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 20px 18px 24px; }
+    }
+
+    .hidden { display: none !important; }
+
+    /* Start screen */
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      background: var(--teal-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.45rem, 3vw, 1.95rem);
+      line-height: 1.35;
+      color: var(--navy);
+    }
+
+    .hero-lead {
+      color: var(--text-muted);
+      margin: 0 0 20px;
+      font-size: 0.98rem;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 22px;
+    }
+
+    .badge {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      color: var(--navy);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 0 0 22px;
+    }
+
+    @media (max-width: 600px) {
+      .info-grid { grid-template-columns: 1fr; }
+    }
+
+    .info-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .info-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .info-value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 2px;
+    }
+
+    .instructor-box {
+      background: #f0f6fb;
+      border-left: 4px solid var(--navy);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      margin: 0 0 24px;
+      font-size: 0.9rem;
+    }
+
+    .instructor-box strong { color: var(--navy); }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 13px 26px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.08s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--teal);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+    }
+
+    .btn-primary:hover { background: var(--teal-dark); }
+
+    .btn-primary:disabled {
+      background: #94a3b8;
+      box-shadow: none;
+      cursor: not-allowed;
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-navy:hover { background: var(--navy-light); }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--navy);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-secondary:hover { background: var(--surface-subtle); }
+
+    .btn-cta-udemy {
+      background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 15px 28px;
+      font-size: 1.03rem;
+      width: 100%;
+      max-width: 520px;
+      box-shadow: 0 6px 18px rgba(13, 148, 136, 0.32);
+    }
+
+    .btn-cta-udemy:hover {
+      background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+    }
+
+    /* Progress & quiz header */
+    .progress-wrap {
+      margin-bottom: 18px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: var(--border-light);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--teal);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .q-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .domain-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .type-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--teal-soft);
+      color: var(--teal-dark);
+      padding: 3px 10px;
+      border-radius: 6px;
+      border: 1px solid #99f6e4;
+    }
+
+    .type-badge.multi {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-color: var(--warn-border);
+    }
+
+    .question-text {
+      font-size: 1.07rem;
+      font-weight: 600;
+      color: #0f172a;
+      margin: 0 0 18px;
+      line-height: 1.7;
+      white-space: pre-line;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 15px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .option-item:hover:not(.locked) {
+      border-color: var(--teal);
+      background: #f0fdfa;
+    }
+
+    .option-item.selected:not(.locked) {
+      border-color: var(--teal);
+      background: var(--teal-soft);
+    }
+
+    .option-item.locked { cursor: default; }
+
+    .option-item.is-correct-choice {
+      border-color: var(--ok);
+      background: var(--ok-bg);
+    }
+
+    .option-item.is-wrong-picked {
+      border-color: var(--ng);
+      background: var(--ng-bg);
+    }
+
+    .option-item input {
+      margin-top: 5px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    .option-num {
+      font-weight: 700;
+      color: var(--navy);
+      min-width: 1.4em;
+    }
+
+    .option-body { flex: 1; font-size: 0.96rem; }
+
+    .hint-msg {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: -10px 0 14px;
+    }
+
+    /* Explanation panel */
+    .explanation-panel {
+      margin-top: 22px;
+      border-top: 2px solid var(--border-light);
+      padding-top: 20px;
+    }
+
+    .result-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .result-banner.correct {
+      background: var(--ok-bg);
+      border: 1.5px solid var(--ok-border);
+      color: var(--ok);
+    }
+
+    .result-banner.incorrect {
+      background: var(--ng-bg);
+      border: 1.5px solid var(--ng-border);
+      color: var(--ng);
+    }
+
+    .exp-heading {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 16px 0 8px;
+    }
+
+    .exp-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .exp-option {
+      padding: 10px 13px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      border-left: 4px solid var(--border);
+      background: var(--surface-subtle);
+    }
+
+    .exp-option.ok {
+      border-left-color: var(--ok);
+      background: var(--ok-bg);
+    }
+
+    .exp-option.ng {
+      border-left-color: #94a3b8;
+    }
+
+    .overall-exp {
+      background: #f0f6fb;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 13px 15px;
+      font-size: 0.92rem;
+      color: #0f172a;
+    }
+
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .ref-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      font-size: 0.88rem;
+    }
+
+    .ref-label {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.8rem;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .ref-value {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86rem;
+      color: #0f172a;
+      word-break: break-word;
+    }
+
+    .copy-btn {
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--teal);
+      background: #ffffff;
+      color: var(--teal-dark);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .copy-btn:hover { background: var(--teal-soft); }
+
+    /* Results screen */
+    .score-hero {
+      text-align: center;
+      padding: 18px 16px 22px;
+      background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%);
+      border: 1px solid #99f6e4;
+      border-radius: 12px;
+      margin-bottom: 22px;
+    }
+
+    .score-num {
+      font-size: clamp(2.2rem, 6vw, 3rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .score-sub {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      margin-top: 6px;
+    }
+
+    .score-comment {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 10px auto 0;
+    }
+
+    .domain-table {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 12px 0 24px;
+    }
+
+    .domain-row {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+
+    .domain-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .domain-bar {
+      width: 100%;
+      height: 8px;
+      background: var(--border-light);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .domain-bar-fill {
+      height: 100%;
+      background: var(--teal);
+      border-radius: 999px;
+    }
+
+    .domain-bar-fill.low { background: #dc2626; }
+    .domain-bar-fill.mid { background: #d97706; }
+
+    .cta-box {
+      background: linear-gradient(135deg, #0f2942 0%, #1a3f63 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 24px 22px;
+      text-align: center;
+      margin: 26px 0 22px;
+    }
+
+    .cta-box h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      line-height: 1.4;
+    }
+
+    .cta-box p {
+      margin: 0 0 16px;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+
+    .cta-points {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 14px;
+      font-size: 0.84rem;
+      color: #99f6e4;
+      margin-bottom: 18px;
+    }
+
+    .review-item {
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: var(--surface-subtle);
+      font-size: 0.9rem;
+    }
+
+    .review-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .pill-ok {
+      font-size: 0.76rem;
+      background: var(--ok-bg);
+      color: var(--ok);
+      border: 1px solid var(--ok-border);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    .pill-ng {
+      font-size: 0.76rem;
+      background: var(--ng-bg);
+      color: var(--ng);
+      border: 1px solid var(--ng-border);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto 40px;
+      padding: 0 16px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .footer-card {
+      background: #edf2f7;
+      border-radius: 10px;
+      padding: 16px 18px;
+      border: 1px solid var(--border-light);
+    }
+
+    /* 試験の切替ナビ（全ページ共通） */
+    .exam-nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .exam-nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .exam-nav-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .exam-tab {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .exam-tab:hover {
+      border-color: var(--teal);
+      background: #f0fdfa;
+    }
+
+    .exam-tab.is-current {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    /* 800px 以下ではラベルを省く（7つのタブを1行に収めるため） */
+    @media (max-width: 800px) {
+      .exam-nav-label { display: none; }
+    }
+
+    /* 640px 以下では、7つのタブを3つと4つの2行に並べる（端末のフォント幅に左右されないようにする） */
+    @media (max-width: 640px) {
+      .exam-nav-inner {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 6px;
+      }
+      .exam-tab {
+        grid-column: span 3;
+        text-align: center;
+        white-space: nowrap;
+        font-size: 0.8rem;
+        padding: 6px 2px;
+      }
+      /* 1行目は名前の長い3つ（CIS-DF・CIS-Discovery・CIS-EM）、2行目は残りの4つ */
+      .exam-tab:nth-of-type(-n+3) { grid-column: span 4; }
+    }
+
+    /* あわせて試せる無料ミニ模試（全ページ共通） */
+    .more-exams { margin-top: 26px; }
+
+    .more-exams-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 4px;
+    }
+
+    .more-exams-lead {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .exam-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .exam-cards { grid-template-columns: 1fr; }
+    }
+
+    .exam-card {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .exam-card:hover {
+      border-color: var(--teal);
+      background: #f0fdfa;
+    }
+
+    .exam-tab:focus-visible,
+    .exam-card:focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 2px;
+    }
+
+    .exam-card-tag {
+      align-self: flex-start;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      background: var(--teal-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .exam-card-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .exam-card-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .exam-card-go {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      margin-top: 4px;
+    }
+
+    .footer-more {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px 22px 22px;
+      margin: 0 0 20px;
+    }
+
+    .footer-author {
+      margin-top: 10px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">ServiceNow 無料お試し模擬試験 <span>｜CSA（Certified System Administrator）</span></div>
+      <div class="header-tag">非公式・オリジナル問題 10問</div>
+    </div>
+  </header>
+
+  <!-- EXAM-NAV:START -->
+  <nav class="exam-nav" aria-label="無料ミニ模試の切り替え">
+    <div class="exam-nav-inner">
+      <span class="exam-nav-label">無料ミニ模試を切り替え：</span>
+      <a class="exam-tab" href="index.html">CIS-DF</a>
+      <a class="exam-tab" href="cis-discovery.html">CIS-Discovery</a>
+      <a class="exam-tab" href="cis-em.html">CIS-EM</a>
+      <a class="exam-tab" href="cad.html">CAD</a>
+      <a class="exam-tab" href="cis-itsm.html">CIS-ITSM</a>
+      <a class="exam-tab" href="cis-sm.html">CIS-SM</a>
+      <a class="exam-tab is-current" href="csa.html" aria-current="page">CSA</a>
+    </div>
+  </nav>
+  <!-- EXAM-NAV:END -->
+
+  <main>
+    <!-- スタート画面 -->
+    <section id="start-screen" class="card">
+      <div class="hero-eyebrow">公式ブループリント KB0011554（2026年1月更新）の6分野に対応</div>
+      <h1>ServiceNow CSA（Certified System Administrator）<br />無料お試し模擬試験 10問</h1>
+      <p class="hero-lead">
+        Udemyで公開している本番形式（60問×6回＝全360問）の演習テストから、6分野すべてを体験できる10問（単一選択7問＋複数選択3問）を抜粋しました。
+        購入前に「日本語の自然さ」「全選択肢の解説の深さ」「一次情報への導線」をそのままお確かめください。
+      </p>
+
+      <div class="badges">
+        <span class="badge">✓ 全選択肢解説つき</span>
+        <span class="badge">✓ PDI確認先（メニューパス）つき</span>
+        <span class="badge">✓ 公式ドキュメント検索語つき</span>
+        <span class="badge">✓ Workflow Studio・ACL・Security Center</span>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="info-label">収録問題数</div>
+          <div class="info-value">10問（6分野から抜粋）</div>
+        </div>
+        <div class="info-box">
+          <div class="info-label">出題形式</div>
+          <div class="info-value">単一選択7問 / 複数選択3問</div>
+        </div>
+        <div class="info-box">
+          <div class="info-label">所要時間目安</div>
+          <div class="info-value">約10〜15分（登録不要）</div>
+        </div>
+      </div>
+
+      <div class="instructor-box">
+        <strong>作成者：安藝 稔（Aki Minoru）｜インフラ・ServiceNowエンジニア</strong><br />
+        働きながら独学・実務で
+        <strong>LPIC-1、Oracle Bronze、ServiceNow認定資格（CSA、CAD、CIS 各種）</strong>を取得。
+        丸暗記ではなく「なぜその答えになるのか」を実機と公式資料で確認できる解説を大切にしています。
+      </div>
+
+      <div class="btn-row">
+        <button id="start-btn" class="btn btn-primary" type="button">無料10問をスタート</button>
+      </div>
+    </section>
+
+    <!-- 出題画面 -->
+    <section id="quiz-screen" class="card hidden">
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-text">問 1 / 10</span>
+          <span id="score-live">現在の正解：0問</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="q-tags">
+        <span id="q-domain" class="domain-badge"></span>
+        <span id="q-type" class="type-badge"></span>
+      </div>
+
+      <p id="q-text" class="question-text"></p>
+      <div id="options-list" class="options-list"></div>
+      <div id="hint-msg" class="hint-msg hidden"></div>
+
+      <div class="btn-row">
+        <button id="check-btn" class="btn btn-primary" type="button" disabled>回答を確認する</button>
+        <button id="next-btn" class="btn btn-navy hidden" type="button">次の問題へ</button>
+      </div>
+
+      <div id="explanation-panel" class="explanation-panel hidden">
+        <div id="result-banner" class="result-banner"></div>
+
+        <div class="exp-heading">選択肢ごとの解説</div>
+        <ul id="exp-options" class="exp-options"></ul>
+
+        <div class="exp-heading">全体の解説</div>
+        <div id="overall-exp" class="overall-exp"></div>
+
+        <div class="ref-grid">
+          <div id="menu-path-card" class="ref-card hidden">
+            <div>
+              <span class="ref-label">PDI 確認先（メニューパス）</span>
+              <span id="menu-path-val" class="ref-value"></span>
+            </div>
+          </div>
+          <div class="ref-card">
+            <div>
+              <span class="ref-label">公式ドキュメント検索語</span>
+              <span id="doc-term-val" class="ref-value"></span>
+            </div>
+            <button id="copy-doc-btn" class="copy-btn" type="button">検索語をコピー</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 結果画面 -->
+    <section id="result-screen" class="card hidden">
+      <div class="score-hero">
+        <div class="score-num" id="final-score">0 / 10問</div>
+        <div class="score-sub" id="final-percent">正答率 0%</div>
+        <p class="score-comment" id="final-comment"></p>
+      </div>
+
+      <div class="exp-heading">分野別の正答率（公式ブループリント 6分野）</div>
+      <div id="domain-results" class="domain-table"></div>
+
+      <div class="cta-box">
+        <h2>本番と同じ60問×6回（全360問）の完全版で実力を仕上げる</h2>
+        <p>
+          今回お試しいただいた10問は、Udemy公開コースのわずか一部です。<br />
+          完全版では重複なしの360問を、本番と同じ6分野配分（単一選択312問＋複数選択48問）で演習できます。
+        </p>
+        <div class="cta-points">
+          <span>✓ 全360問・全選択肢解説つき</span>
+          <span>✓ 305問にPDI確認先・全360問に公式検索語</span>
+          <span>✓ 試験モード（90分）/ 分野別の演習モード</span>
+        </div>
+        <a id="udemy-cta-link" class="btn btn-cta-udemy" href="#" target="_blank" rel="noopener noreferrer">
+          Udemyで完全版（360問）を見る →
+        </a>
+      </div>
+
+      <div class="exp-heading">回答の振り返り</div>
+      <div id="review-list"></div>
+
+      <div class="btn-row" style="margin-top: 20px;">
+        <button id="retry-btn" class="btn btn-secondary" type="button">もう一度10問に挑戦する</button>
+      </div>
+
+      <div class="more-exams">
+        <h2 class="more-exams-title">あわせて試せる無料ミニ模試</h2>
+        <p class="more-exams-lead">同じ形式（全選択肢解説・確認先・公式ドキュメント検索語つき）で、ほかの試験も10問ずつ試せます。登録は不要です。</p>
+        <!-- MORE-EXAMS-RESULT:START -->
+        <div class="exam-cards">
+          <a class="exam-card" href="index.html">
+            <span class="exam-card-tag">CMDB・CSDM</span>
+            <span class="exam-card-title">CIS-DF（Data Foundations）無料ミニ模試</span>
+            <span class="exam-card-desc">IRE、CMDB Health、CMDB 360、CSDM 5.0 など5分野から10問</span>
+            <span class="exam-card-go">10問を試す →</span>
+          </a>
+          <a class="exam-card" href="cis-discovery.html">
+            <span class="exam-card-tag">ITOM</span>
+            <span class="exam-card-title">CIS-Discovery 無料ミニ模試</span>
+            <span class="exam-card-desc">パターン、MID Server、ECC Queue、CMDB など4分野から10問</span>
+            <span class="exam-card-go">10問を試す →</span>
+          </a>
+          <a class="exam-card" href="cis-em.html">
+            <span class="exam-card-tag">ITOM</span>
+            <span class="exam-card-title">CIS-EM（Event Management）無料ミニ模試</span>
+            <span class="exam-card-desc">イベントルール、アラートのグループ化、SOW のアラート自動化など6分野から10問</span>
+            <span class="exam-card-go">10問を試す →</span>
+          </a>
+          <a class="exam-card" href="cad.html">
+            <span class="exam-card-tag">開発</span>
+            <span class="exam-card-title">CAD（Application Developer）無料ミニ模試</span>
+            <span class="exam-card-desc">スコープ、クライアントスクリプト、ACL、Workflow Studio など6分野から10問</span>
+            <span class="exam-card-go">10問を試す →</span>
+          </a>
+          <a class="exam-card" href="cis-itsm.html">
+            <span class="exam-card-tag">ITSM</span>
+            <span class="exam-card-title">CIS-ITSM（IT Service Management）無料ミニ模試</span>
+            <span class="exam-card-desc">SLA、問題のステータス、変更承認ポリシー、Catalog UI Policy など6分野から10問</span>
+            <span class="exam-card-go">10問を試す →</span>
+          </a>
+          <a class="exam-card" href="cis-sm.html">
+            <span class="exam-card-tag">ITOM</span>
+            <span class="exam-card-title">CIS-SM（Service Mapping）無料ミニ模試</span>
+            <span class="exam-card-desc">Pattern Designer の正規表現、MID Server、マッピング手法、識別ルールなど6分野から10問</span>
+            <span class="exam-card-go">10問を試す →</span>
+          </a>
+        </div>
+        <!-- MORE-EXAMS-RESULT:END -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <section id="footer-more" class="footer-more" aria-label="あわせて試せる無料ミニ模試">
+      <h2 class="more-exams-title">あわせて試せる無料ミニ模試</h2>
+      <p class="more-exams-lead">同じ形式（全選択肢解説・確認先・公式ドキュメント検索語つき）で、ほかの試験も10問ずつ試せます。登録は不要です。</p>
+      <!-- MORE-EXAMS-FOOTER:START -->
+      <div class="exam-cards">
+        <a class="exam-card" href="index.html">
+          <span class="exam-card-tag">CMDB・CSDM</span>
+          <span class="exam-card-title">CIS-DF（Data Foundations）無料ミニ模試</span>
+          <span class="exam-card-desc">IRE、CMDB Health、CMDB 360、CSDM 5.0 など5分野から10問</span>
+          <span class="exam-card-go">10問を試す →</span>
+        </a>
+        <a class="exam-card" href="cis-discovery.html">
+          <span class="exam-card-tag">ITOM</span>
+          <span class="exam-card-title">CIS-Discovery 無料ミニ模試</span>
+          <span class="exam-card-desc">パターン、MID Server、ECC Queue、CMDB など4分野から10問</span>
+          <span class="exam-card-go">10問を試す →</span>
+        </a>
+        <a class="exam-card" href="cis-em.html">
+          <span class="exam-card-tag">ITOM</span>
+          <span class="exam-card-title">CIS-EM（Event Management）無料ミニ模試</span>
+          <span class="exam-card-desc">イベントルール、アラートのグループ化、SOW のアラート自動化など6分野から10問</span>
+          <span class="exam-card-go">10問を試す →</span>
+        </a>
+        <a class="exam-card" href="cad.html">
+          <span class="exam-card-tag">開発</span>
+          <span class="exam-card-title">CAD（Application Developer）無料ミニ模試</span>
+          <span class="exam-card-desc">スコープ、クライアントスクリプト、ACL、Workflow Studio など6分野から10問</span>
+          <span class="exam-card-go">10問を試す →</span>
+        </a>
+        <a class="exam-card" href="cis-itsm.html">
+          <span class="exam-card-tag">ITSM</span>
+          <span class="exam-card-title">CIS-ITSM（IT Service Management）無料ミニ模試</span>
+          <span class="exam-card-desc">SLA、問題のステータス、変更承認ポリシー、Catalog UI Policy など6分野から10問</span>
+          <span class="exam-card-go">10問を試す →</span>
+        </a>
+        <a class="exam-card" href="cis-sm.html">
+          <span class="exam-card-tag">ITOM</span>
+          <span class="exam-card-title">CIS-SM（Service Mapping）無料ミニ模試</span>
+          <span class="exam-card-desc">Pattern Designer の正規表現、MID Server、マッピング手法、識別ルールなど6分野から10問</span>
+          <span class="exam-card-go">10問を試す →</span>
+        </a>
+      </div>
+      <!-- MORE-EXAMS-FOOTER:END -->
+    </section>
+
+    <div class="footer-card">
+      <strong>免責事項・AI利用の開示：</strong><br />
+      本サイトの問題は ServiceNow の公式ブループリント（KB0011554・2026年1月更新）および公開の公式ドキュメントをもとに独自に作成した非公式のオリジナル模擬試験です。実際の試験問題の転載や翻訳（いわゆるダンプ）はありません。問題文・選択肢・解説の作成と見直しにAIツールを利用し、公開前に講師自身が確認しています。<br />
+      本サイトは ServiceNow, Inc. とは提携・承認・後援の関係にありません。ServiceNow および関連する製品名・資格名は ServiceNow, Inc. の商標または登録商標です。本演習の点数から合否を保証・予想することはできません。受験前に必ず ServiceNow University および試験配信元（Pearson VUE）の最新案内をご確認ください。
+      <br />本サイトは、アクセス数を把握するために GoatCounter を利用しています。Cookie は使わず、個人を特定する情報は保存しません。
+      <div class="footer-author">作成：安藝 稔（Aki Minoru）</div>
+    </div>
+  </footer>
+
+  <script>
+    // Udemy CSA コースリンク
+    const UDEMY_CSA_URL = "https://www.udemy.com/course/servicenow-csa-practice-tests-jp/?referralCode=75EC699FB55BDD551E6A";
+
+    const DOMAIN_ORDER = [
+      "分野1 Platform Overview and Navigation",
+      "分野2 Instance Configuration",
+      "分野3 Configuring Applications for Collaboration",
+      "分野4 Self Service & Automation",
+      "分野5 Database Management and Platform Security",
+      "分野6 Data Migration and Integration"
+    ];
+
+    // CSA_再修正版 / CSA_模試1_解説付き.txt より6分野から計10問を抜粋
+    const QUESTIONS = [
+      {
+        sourceNum: "第1回 問2",
+        domain: "分野1 Platform Overview and Navigation",
+        selectCount: 2,
+        text: "導入を検討している企業の情報システム部長が「クラウドサービスだと、他社のデータと同じデータベースに自社のデータが同居するのではないか」と懸念しています。ServiceNow の標準的なクラウド構成について、正しい説明を2つ選んでください。",
+        options: [
+          "同じ業種の顧客どうしで1つのデータベースを共有する",
+          "本番インスタンスだけが専用で、開発インスタンスは他社と共有する",
+          "全顧客が1つのデータベースを共有し、会社を示す列で行を区別する",
+          "インスタンスごとに、アプリケーションやカスタマイズも分かれている",
+          "顧客のインスタンスごとに専用のデータベースが用意される"
+        ],
+        answers: [4, 5],
+        optionExplanations: [
+          "不正解。業種単位で共有する構成はありません。共有の範囲を狭めれば実態に近いと考えた誤りです。",
+          "不正解。本番かどうかで扱いは変わりません。開発用は簡易な扱いだろうという推測による誤りです。",
+          "不正解。これは一般的なマルチテナント構成の説明です。クラウドサービスはすべてこの方式だと思い込んでいます。",
+          "正解。インスタンスはそれぞれ独立しており、データだけでなく、アプリケーションやカスタマイズもインスタンスごとに分かれています。",
+          "正解。ServiceNow はマルチインスタンス構成を採用しており、インスタンスごとに専用のデータベースが割り当てられます。"
+        ],
+        overall: "インスタンスは固有の URL を持つ独立した環境で、データベースも顧客ごとに分かれています。他社のデータと混在しない点と、アップグレードの時期を顧客ごとに決められる点が、この構成の特徴です。",
+        menuPath: "",
+        docTerm: "Multi-instance architecture"
+      },
+      {
+        sourceNum: "第1回 問7",
+        domain: "分野2 Instance Configuration",
+        selectCount: 1,
+        text: "ある担当者がインシデント一覧の左上にある歯車アイコンから、表示する列を追加しました。この変更はだれの画面に反映されますか。",
+        options: [
+          "同じロールを持つ全ユーザー",
+          "同じグループの全ユーザー",
+          "インスタンスの全ユーザー",
+          "変更した本人だけ"
+        ],
+        answers: [4],
+        optionExplanations: [
+          "不正解。ロール単位で配布される仕組みではありません。画面の見え方はロールで決まると思い込みやすい点です。",
+          "不正解。グループ単位でも共有されません。チームで同じ一覧を見ているという感覚からの誤りです。",
+          "不正解。全ユーザーに効くのは、管理者が行う Configure の List Layout です。2つの操作を同じものと捉えています。",
+          "正解。歯車アイコンの Personalize List は個人向けの設定で、ほかのユーザーの一覧は変わりません。"
+        ],
+        overall: "本人だけに効く変更がパーソナライズ、標準の機能で全体に効かせる変更が構成です。同じ列の変更でも、入り口によって影響範囲が違います。",
+        menuPath: "一覧の列見出しにある歯車のアイコン",
+        docTerm: "Personalize a list"
+      },
+      {
+        sourceNum: "第1回 問11",
+        domain: "分野3 Configuring Applications for Collaboration",
+        selectCount: 1,
+        text: "インシデント一覧に、左から順に All、Active = true、Priority = 1 - Critical、Category = Network と並んだパンくずリストが表示されています。担当者が Priority = 1 - Critical の文字の部分をクリックしました。一覧に適用される条件はどうなりますか。",
+        options: [
+          "Active と Priority の条件が残り、Category の条件が外れる",
+          "Priority の条件だけが残る",
+          "すべての条件が外れる",
+          "Priority の条件だけが外れ、Active と Category の条件が残る"
+        ],
+        answers: [1],
+        optionExplanations: [
+          "正解。条件名をクリックすると、その条件より右側にある条件がすべて外れ、クリックした条件までが残ります。",
+          "不正解。左側の条件は外れません。クリックした条件だけで絞り直されると判断すると誤ります。",
+          "不正解。すべて外れるのは All をクリックしたときです。どこをクリックしても初期状態に戻るという思い込みによる誤りです。",
+          "不正解。その条件だけを外すのは、条件の手前にある区切り記号をクリックしたときです。条件名のクリックと区別できていません。"
+        ],
+        overall: "パンくずリストは、クリックする位置によって結果が変わります。条件名のクリックと区切り記号のクリックの違いを、実際の画面で確かめておきます。",
+        menuPath: "任意の一覧の上部に表示されるパンくず",
+        docTerm: "Filter breadcrumbs"
+      },
+      {
+        sourceNum: "第1回 問18",
+        domain: "分野3 Configuring Applications for Collaboration",
+        selectCount: 3,
+        text: "Task テーブルを拡張して作られているテーブルを3つ選んでください。",
+        options: [
+          "Configuration Item [cmdb_ci]",
+          "Change Request [change_request]",
+          "Problem [problem]",
+          "Incident [incident]",
+          "User [sys_user]"
+        ],
+        answers: [2, 3, 4],
+        optionExplanations: [
+          "不正解。cmdb_ci は CMDB 側のテーブルで、Task の子ではありません。インシデントから参照されるため同じ系統だという前提が誤っています。",
+          "正解。Change Request も Task を拡張したテーブルです。",
+          "正解。Problem は、Task テーブルを拡張したテーブルです。",
+          "正解。Incident は Task を拡張したテーブルで、Number、State、Assigned to などを Task から引き継いでいます。",
+          "不正解。sys_user はユーザーの情報を持つ独立したテーブルです。担当者として Task に登場するため子テーブルだと受け取ると間違えます。"
+        ],
+        overall: "インシデント、問題、変更要求などの作業系レコードは Task を親に持ちます。共通のフィールドや割り当ての仕組みを使い回せるのはこのためです。",
+        menuPath: "All > System Definition > Tables",
+        docTerm: "Task table"
+      },
+      {
+        sourceNum: "第1回 問29",
+        domain: "分野4 Self Service & Automation",
+        selectCount: 1,
+        text: "従業員がカタログからマウス、キーボード、モニターの3種類の品目をカートに入れ、1回の操作で発注しました。このとき作成される Request（REQ）と Requested Item（RITM）のレコード数として正しいものはどれですか。",
+        options: [
+          "REQ 1件、RITM 1件",
+          "REQ 1件、RITM 3件",
+          "REQ 3件、RITM 1件",
+          "REQ 3件、RITM 3件"
+        ],
+        answers: [2],
+        optionExplanations: [
+          "不正解。RITM は品目ごとに作られます。1回の発注はすべて1件にまとまると受け取ると間違えます。",
+          "正解。1回の発注で REQ が1件作られ、その下に品目ごとの RITM が3件作られます。",
+          "不正解。親子の関係が逆です。REQ と RITM の役割を取り違えがちです。",
+          "不正解。REQ は発注1回につき1件です。品目ごとに申請全体が分かれるという前提が誤っています。"
+        ],
+        overall: "カタログの発注は、Request、Requested Item、Catalog Task の3階層で管理されます。発注全体、品目、品目を届けるための作業という対応で覚えます。",
+        menuPath: "All > Self-Service > My Requests",
+        docTerm: "Requests, requested items, and catalog tasks"
+      },
+      {
+        sourceNum: "第1回 問33",
+        domain: "分野4 Self Service & Automation",
+        selectCount: 1,
+        text: "設計者がレコード作成をトリガーとするフローを作り、Test ボタンでの実行は成功しました。しかし、利用者が実際にレコードを作成してもフローが動きません。最初に確認すべき点はどれですか。",
+        options: [
+          "フローが Update Set に入っているか",
+          "利用者にフロー作成用のロールがあるか",
+          "フローが有効化（Activate）されているか",
+          "フローにサブフローが含まれているか"
+        ],
+        answers: [3],
+        optionExplanations: [
+          "不正解。Update Set に入っているかどうかは、そのインスタンスでの実行に関係しません。移送の準備と実行の条件を混同した誤りです。",
+          "不正解。フローを動かすきっかけを作る利用者に、作成用のロールは不要です。動かす人にも設計者と同じ権限が必要だと早合点しやすい点です。",
+          "正解。Test は有効化していなくても実行できます。トリガーで自動的に動かすには、フローを有効化する必要があります。",
+          "不正解。サブフローの有無は、トリガーで動くかどうかに関係しません。部品が足りないと動かないと考えるのは誤りです。"
+        ],
+        overall: "フローは、保存、テスト、有効化の段階を踏みます。テストで成功しても、有効化するまでは実際のトリガーでは動きません。",
+        menuPath: "All > Process Automation > Workflow Studio",
+        docTerm: "Activate a flow"
+      },
+      {
+        sourceNum: "第1回 問40",
+        domain: "分野5 Database Management and Platform Security",
+        selectCount: 1,
+        text: "ある Access Control ルールに、必要なロール、Condition、Script の3つがすべて設定されています。利用者がこのルールでアクセスを許可される条件はどれですか。",
+        options: [
+          "Script の結果だけで決まる",
+          "3つのうち、いずれか1つを満たせばよい",
+          "ロールを満たせば、Condition と Script は評価されない",
+          "3つすべてを満たす必要がある"
+        ],
+        answers: [4],
+        optionExplanations: [
+          "不正解。Script が他の設定を無効にすることはありません。スクリプトが最も強いと受け取ると間違えます。",
+          "不正解。どれか1つでよいと考えていますが、設定されたものはすべて満たす必要があります。",
+          "不正解。ロールがあっても、残りの評価は省略されません。ロールが最優先だという前提が誤っています。",
+          "正解。ロール、Condition、Script のうち設定されているものすべてが真になったときに、そのルールを通過します。"
+        ],
+        overall: "Access Control は、対象、操作、許可の条件で構成されます。許可の条件として設定した項目は、すべて満たす必要があります。なお、ルールには Deny Unless と Allow If の2種類があり、Deny Unless のルールが先に評価されます。",
+        menuPath: "All > System Security > Access Control (ACL)",
+        docTerm: "Access control list rules"
+      },
+      {
+        sourceNum: "第1回 問46",
+        domain: "分野5 Database Management and Platform Security",
+        selectCount: 1,
+        text: "管理者が同じ機器一覧のファイルを2回インポートしたところ、取り込み先のテーブルに同じシリアル番号のレコードが2件ずつできてしまいました。2回目は既存のレコードを更新させたかった場合、Transform Map で何をしておくべきでしたか。",
+        options: [
+          "インポートセットテーブルを削除してから再実行する",
+          "すべてのフィールドマップを必須にする",
+          "Transform Map の Run business rules のチェックを外す",
+          "シリアル番号のフィールドマップで Coalesce を有効にする"
+        ],
+        answers: [4],
+        optionExplanations: [
+          "不正解。一時置き場を空にしても、取り込み先の既存レコードとは照合されません。前回のデータが残っているせいだと判断すると誤ります。",
+          "不正解。必須にしても、既存のレコードとの照合は行われません。入力の制約で重複を防げるという理解は正しくありません。",
+          "不正解。ビジネスルールを動かすかどうかの設定で、重複の判定には関係しません。",
+          "正解。Coalesce を有効にしたフィールドの値が一致する既存レコードがあれば更新され、なければ新規に作成されます。"
+        ],
+        overall: "Coalesce は、インポートのたびに新規作成するか既存を更新するかを決める設定です。一意に識別できるフィールドに設定します。",
+        menuPath: "All > System Import Sets > Administration > Transform Maps",
+        docTerm: "Coalesce"
+      },
+      {
+        sourceNum: "第1回 問51",
+        domain: "分野5 Database Management and Platform Security",
+        selectCount: 1,
+        text: "管理者が、インスタンスのセキュリティ関連の設定が ServiceNow の推奨値にどの程度沿っているかを数値で把握し、推奨から外れている設定を見つけて修正したいと考えています。どこで確認しますか。",
+        options: [
+          "Schema Map",
+          "Security Center の Hardening",
+          "System Logs",
+          "Application Manager にある更新の一覧"
+        ],
+        answers: [2],
+        optionExplanations: [
+          "不正解。Schema Map はテーブルの関係を見る機能です。",
+          "正解。Hardening は、インスタンスの設定を推奨値と比べて準拠の度合いを示し、外れている設定を一覧で確認、変更できます。",
+          "不正解。ログは起きた出来事の記録で、設定が推奨に沿っているかは示しません。セキュリティの確認はログを見ることだと早合点しやすい点です。",
+          "不正解。Application Manager はアプリケーションの導入と更新の場所です。更新していれば安全だと考えるのは誤りです。"
+        ],
+        overall: "Security Center には、設定の強化、スキャン、指標、ベストプラクティスの機能があります。準拠の度合いは設定との一致を示すもので、安全を保証するものではない点にも注意します。",
+        menuPath: "All メニューで Security Center を開き、Security Configuration のコンソールの Hardening へ進む",
+        docTerm: "Security Center hardening"
+      },
+      {
+        sourceNum: "第1回 問58",
+        domain: "分野6 Data Migration and Integration",
+        selectCount: 2,
+        text: "開発インスタンスで行った次の作業のうち、Update Set に記録されるものを2つ選んでください。",
+        options: [
+          "新しく作成したビジネスルール",
+          "テスト用に登録したインシデントレコード",
+          "インシデントフォームのレイアウト変更",
+          "新しく登録したユーザーレコード"
+        ],
+        answers: [1, 3],
+        optionExplanations: [
+          "正解。ビジネスルールも構成の変更として記録されます。",
+          "不正解。インシデントは業務データであり、記録されません。インスタンスで行った作業はすべて記録されるという想定は成り立ちません。",
+          "正解。フォームのレイアウトは構成の変更であり、Update Set に記録されます。",
+          "不正解。ユーザーレコードもデータであり、記録されません。管理者が登録したものは構成だという認識は誤りです。"
+        ],
+        overall: "Update Set が記録するのは構成の変更で、業務データやユーザー、グループなどのデータは対象外です。データを移すときは、エクスポートとインポートなど別の手段を使います。",
+        menuPath: "All > System Update Sets > Local Update Sets",
+        docTerm: "Customizations tracked by update sets"
+      }
+    ];
+
+    let currentIndex = 0;
+    let selected = [];
+    let answered = false;
+    let results = [];
+
+    const startScreen = document.getElementById("start-screen");
+    const quizScreen = document.getElementById("quiz-screen");
+    const resultScreen = document.getElementById("result-screen");
+
+    const startBtn = document.getElementById("start-btn");
+    const checkBtn = document.getElementById("check-btn");
+    const nextBtn = document.getElementById("next-btn");
+    const retryBtn = document.getElementById("retry-btn");
+    const copyDocBtn = document.getElementById("copy-doc-btn");
+
+    const progressText = document.getElementById("progress-text");
+    const scoreLive = document.getElementById("score-live");
+    const progressFill = document.getElementById("progress-fill");
+    const qDomain = document.getElementById("q-domain");
+    const qType = document.getElementById("q-type");
+    const qText = document.getElementById("q-text");
+    const optionsList = document.getElementById("options-list");
+    const hintMsg = document.getElementById("hint-msg");
+
+    const explanationPanel = document.getElementById("explanation-panel");
+    const resultBanner = document.getElementById("result-banner");
+    const expOptions = document.getElementById("exp-options");
+    const overallExp = document.getElementById("overall-exp");
+    const menuPathCard = document.getElementById("menu-path-card");
+    const menuPathVal = document.getElementById("menu-path-val");
+    const docTermVal = document.getElementById("doc-term-val");
+
+    document.getElementById("udemy-cta-link").href = UDEMY_CSA_URL;
+
+    function startQuiz() {
+      currentIndex = 0;
+      results = [];
+      startScreen.classList.add("hidden");
+      resultScreen.classList.add("hidden");
+      quizScreen.classList.remove("hidden");
+      // 回答中と結果画面ではフッター側の相互リンクを隠す（結果画面は画面内に同じカードがあるため）
+      document.getElementById("footer-more").classList.add("hidden");
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderQuestion() {
+      const q = QUESTIONS[currentIndex];
+      selected = [];
+      answered = false;
+
+      progressText.textContent = `問 ${currentIndex + 1} / ${QUESTIONS.length}`;
+      const correctSoFar = results.filter(r => r.isCorrect).length;
+      scoreLive.textContent = `現在の正解：${correctSoFar}問`;
+      progressFill.style.width = `${(currentIndex / QUESTIONS.length) * 100}%`;
+
+      qDomain.textContent = q.domain;
+      if (q.selectCount > 1) {
+        qType.textContent = `複数選択（${q.selectCount}つ選択）`;
+        qType.classList.add("multi");
+        hintMsg.textContent = `※ ${q.selectCount}つ選んでから「回答を確認する」を押してください。`;
+        hintMsg.classList.remove("hidden");
+      } else {
+        qType.textContent = "単一選択（1つ選択）";
+        qType.classList.remove("multi");
+        hintMsg.classList.add("hidden");
+      }
+
+      qText.textContent = q.text;
+      optionsList.innerHTML = "";
+
+      q.options.forEach((optText, idx) => {
+        const optNum = idx + 1;
+        const label = document.createElement("label");
+        label.className = "option-item";
+        label.dataset.num = String(optNum);
+
+        const input = document.createElement("input");
+        input.type = q.selectCount > 1 ? "checkbox" : "radio";
+        input.name = "quiz-option";
+        input.value = String(optNum);
+        input.addEventListener("change", () => handleSelect(q, optNum, input));
+
+        const numSpan = document.createElement("span");
+        numSpan.className = "option-num";
+        numSpan.textContent = `${optNum}.`;
+
+        const bodySpan = document.createElement("span");
+        bodySpan.className = "option-body";
+        bodySpan.textContent = optText;
+
+        label.appendChild(input);
+        label.appendChild(numSpan);
+        label.appendChild(bodySpan);
+        optionsList.appendChild(label);
+      });
+
+      checkBtn.disabled = true;
+      checkBtn.classList.remove("hidden");
+      nextBtn.classList.add("hidden");
+      nextBtn.textContent = currentIndex === QUESTIONS.length - 1 ? "結果を見る" : "次の問題へ";
+      explanationPanel.classList.add("hidden");
+      copyDocBtn.textContent = "検索語をコピー";
+    }
+
+    function handleSelect(q, optNum, input) {
+      if (answered) return;
+      if (q.selectCount === 1) {
+        selected = [optNum];
+      } else {
+        if (input.checked) {
+          if (selected.length >= q.selectCount) {
+            input.checked = false;
+            return;
+          }
+          selected.push(optNum);
+        } else {
+          selected = selected.filter(n => n !== optNum);
+        }
+      }
+
+      document.querySelectorAll(".option-item").forEach(el => {
+        const n = Number(el.dataset.num);
+        el.classList.toggle("selected", selected.includes(n));
+      });
+
+      checkBtn.disabled = selected.length !== q.selectCount;
+    }
+
+    function checkAnswer() {
+      if (answered) return;
+      const q = QUESTIONS[currentIndex];
+      answered = true;
+
+      const sortedPicked = [...selected].sort((a, b) => a - b);
+      const sortedAns = [...q.answers].sort((a, b) => a - b);
+      const isCorrect =
+        sortedPicked.length === sortedAns.length &&
+        sortedPicked.every((v, i) => v === sortedAns[i]);
+
+      results.push({
+        domain: q.domain,
+        sourceNum: q.sourceNum,
+        text: q.text,
+        picked: sortedPicked,
+        answers: sortedAns,
+        isCorrect
+      });
+
+      // Lock options and color-code
+      document.querySelectorAll(".option-item").forEach(el => {
+        const n = Number(el.dataset.num);
+        const input = el.querySelector("input");
+        input.disabled = true;
+        el.classList.add("locked");
+        if (sortedAns.includes(n)) {
+          el.classList.add("is-correct-choice");
+        } else if (sortedPicked.includes(n)) {
+          el.classList.add("is-wrong-picked");
+        }
+      });
+
+      const correctSoFar = results.filter(r => r.isCorrect).length;
+      scoreLive.textContent = `現在の正解：${correctSoFar}問`;
+      progressFill.style.width = `${((currentIndex + 1) / QUESTIONS.length) * 100}%`;
+
+      resultBanner.className = `result-banner ${isCorrect ? "correct" : "incorrect"}`;
+      resultBanner.textContent = isCorrect
+        ? `◯ 正解！（正解：${sortedAns.join(", ")}）`
+        : `× 不正解（あなたの回答：${sortedPicked.join(", ")} ／ 正解：${sortedAns.join(", ")}）`;
+
+      expOptions.innerHTML = "";
+      q.optionExplanations.forEach((txt, idx) => {
+        const li = document.createElement("li");
+        const isOptCorrect = sortedAns.includes(idx + 1);
+        li.className = `exp-option ${isOptCorrect ? "ok" : "ng"}`;
+        li.textContent = `${idx + 1}. ${txt}`;
+        expOptions.appendChild(li);
+      });
+
+      overallExp.textContent = q.overall;
+
+      if (q.menuPath) {
+        menuPathCard.classList.remove("hidden");
+        menuPathVal.textContent = q.menuPath;
+      } else {
+        menuPathCard.classList.add("hidden");
+      }
+      docTermVal.textContent = q.docTerm;
+
+      checkBtn.classList.add("hidden");
+      nextBtn.classList.remove("hidden");
+      explanationPanel.classList.remove("hidden");
+      explanationPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function nextStep() {
+      if (currentIndex < QUESTIONS.length - 1) {
+        currentIndex += 1;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        showResults();
+      }
+    }
+
+    function showResults() {
+      quizScreen.classList.add("hidden");
+      resultScreen.classList.remove("hidden");
+      track("finish");
+
+      const total = QUESTIONS.length;
+      const correct = results.filter(r => r.isCorrect).length;
+      const pct = Math.round((correct / total) * 100);
+
+      document.getElementById("final-score").textContent = `${correct} / ${total}問`;
+      document.getElementById("final-percent").textContent = `正答率 ${pct}%`;
+
+      let comment = "";
+      if (pct >= 80) {
+        comment = "高い理解度です！公式ブループリントでは合格基準点は非公開とされていますが、復習の目安（80%以上）をクリアしています。本番形式（60問×6回）で時間配分と知識の抜け漏れを仕上げていきましょう。";
+      } else if (pct >= 60) {
+        comment = "良い基礎ができています。間違えた問題の「PDI確認先」と「公式ドキュメント検索語」をたどり、混同しやすい設定どうしの違いを整理すると一気に安定します。";
+      } else {
+        comment = "ここから伸びる余地が大きいです！CSAの範囲には、パーソナライズと構成、UI Policy と Data Policy のように、混同しやすい論点が多くあります。全選択肢の解説を手がかりに、まずは低正答率の分野から固めましょう。";
+      }
+      document.getElementById("final-comment").textContent = comment;
+
+      const domainContainer = document.getElementById("domain-results");
+      domainContainer.innerHTML = "";
+      DOMAIN_ORDER.forEach(domain => {
+        const items = results.filter(r => r.domain === domain);
+        const okCount = items.filter(r => r.isCorrect).length;
+        const dPct = items.length ? Math.round((okCount / items.length) * 100) : 0;
+
+        const row = document.createElement("div");
+        row.className = "domain-row";
+
+        const top = document.createElement("div");
+        top.className = "domain-row-top";
+        top.innerHTML = `<span>${domain}</span><span>${okCount} / ${items.length}問（${dPct}%）</span>`;
+
+        const bar = document.createElement("div");
+        bar.className = "domain-bar";
+        const fill = document.createElement("div");
+        fill.className = `domain-bar-fill ${dPct === 0 ? "low" : dPct < 100 ? "mid" : ""}`;
+        fill.style.width = `${dPct}%`;
+        bar.appendChild(fill);
+
+        row.appendChild(top);
+        row.appendChild(bar);
+        domainContainer.appendChild(row);
+      });
+
+      const reviewList = document.getElementById("review-list");
+      reviewList.innerHTML = "";
+      results.forEach((r, idx) => {
+        const div = document.createElement("div");
+        div.className = "review-item";
+
+        const head = document.createElement("div");
+        head.className = "review-head";
+        const pill = document.createElement("span");
+        pill.className = r.isCorrect ? "pill-ok" : "pill-ng";
+        pill.textContent = r.isCorrect ? "正解" : "不正解";
+
+        const title = document.createElement("span");
+        title.textContent = `問${idx + 1}（${r.domain}）`;
+
+        head.appendChild(pill);
+        head.appendChild(title);
+
+        const body = document.createElement("div");
+        body.style.color = "#475569";
+        body.textContent = `${r.text.slice(0, 65)}… ／ あなたの回答：${r.picked.join(", ")} ／ 正解：${r.answers.join(", ")}`;
+
+        div.appendChild(head);
+        div.appendChild(body);
+        reviewList.appendChild(div);
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    copyDocBtn.addEventListener("click", async () => {
+      const term = docTermVal.textContent;
+      try {
+        await navigator.clipboard.writeText(term);
+        copyDocBtn.textContent = "コピーしました！";
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = term;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        copyDocBtn.textContent = "コピーしました！";
+      }
+      setTimeout(() => { copyDocBtn.textContent = "検索語をコピー"; }, 1800);
+    });
+
+    startBtn.addEventListener("click", startQuiz);
+    checkBtn.addEventListener("click", checkAnswer);
+    nextBtn.addEventListener("click", nextStep);
+    retryBtn.addEventListener("click", startQuiz);
+
+    // アクセス計測（GoatCounter）。計測が止められていても、サイトの動作には影響しない
+    const TRACK_KEY = "csa";
+    function track(name) {
+      try {
+        if (window.location.host !== "aki-minoru.github.io") return;
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ path: name + "-" + TRACK_KEY, event: true });
+        }
+      } catch (e) {
+        // 計測の失敗は無視する
+      }
+    }
+    startBtn.addEventListener("click", () => track("start"));
+    document.getElementById("udemy-cta-link").addEventListener("click", () => track("udemy"));
+  </script>
+  <script data-goatcounter="https://aki-minoru.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
